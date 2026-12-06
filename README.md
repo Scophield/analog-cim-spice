@@ -1,6 +1,6 @@
 # A Pipelined Analog Compute-in-Memory DNN Inference Accelerator with Hardware Variability Compensation
 
-SPICE netlists, simulation outputs, and accuracy scripts.
+SPICE netlists, simulation outputs, and Python programs for calculating classification accuracy.
 
 1. **DNN with input level shifters:** [Netlists](DNN_Level_Shifter/dnn_netlists.zip), [98% pre-WTA waveforms](DNN_Level_Shifter/dnn_output_waveforms.csv), and [scoring script](DNN_Level_Shifter/score_front.py).
 2. **WTA replay example:** [WTA_98_Replay](WTA_98_Replay) takes the PWL inputs derived from those waveforms. The LTspice smoke deck checks that the replay runs; it does not report post-WTA accuracy.
