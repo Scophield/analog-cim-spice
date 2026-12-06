@@ -4,7 +4,7 @@ This package contains the two-stage sequential simulation workflow for a fully a
 
 ## 1. DNN with level-shifted inputs
 
-Extract `DNN_Level_Shifter/dnn_netlists.zip` into `DNN_Level_Shifter/`. Place the PTM 32 nm high-performance model card, named `32nm_HP.pm`, in that directory. The model is not bundled in the public package; obtain it from the [PTM project](https://ptm.asu.edu/). Run `dnn_level_shifter.sp` from that directory with a compatible SPICE simulator (archived front-end: FineSim). The deck includes `pixels_and_clocks.sp`.
+Extract `DNN_Level_Shifter/dnn_netlists.zip` into `DNN_Level_Shifter/`. Place the PTM 32 nm high-performance model card, named `32nm_HP.pm`, in that directory. The model is not bundled in the public package; obtain it from the [PTM project archive](https://mec.umn.edu/ptm) under **Bulk CMOS Models → 32 nm PTM → HP**. Run `dnn_level_shifter.sp` from that directory with a compatible SPICE simulator (archived front-end: FineSim). The deck includes `pixels_and_clocks.sp`.
 
 `dnn_output_waveforms.csv` has one shared time column in seconds and ten output columns in volts. The original CSV export is also provided for the analysis and conversion scripts. From the repository root:
 
