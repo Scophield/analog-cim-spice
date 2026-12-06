@@ -1,4 +1,4 @@
-# Fully Analog ReRAM Compute-in-Memory: DNN-to-WTA SPICE
+# A Pipelined Analog Compute-in-Memory DNN Inference Accelerator with Hardware Variability Compensation
 
 Get `32nm_HP.pm` from the [PTM archive](https://mec.umn.edu/ptm) (Bulk CMOS Models → 32 nm → HP) and place a copy in each simulation folder.
 
