@@ -58,7 +58,7 @@ def front():
         ev.append([t,i,truth,pred,int(pred==truth)]+v)
     n=sum(r[4] for r in ev)
     write_csv(HERE/'front_decision_samples.csv',['time_ns','sample_index','true_label','argmax_digit','correct']+sigs,ev)
-    print(f'Front argmax at 78 + 20*k ns: {n}/{len(ev)} ({100*n/len(ev):.1f}%); shared time axis={common}; source rows={len(waves[0])}')
+    print(f'Front argmax at 78 + 20*k ns: {n}/{len(ev)} ({100*n/len(ev):.0f}%, rounded); shared time axis={common}; source rows={len(waves[0])}')
     assert n==489
 
 def replay():
