@@ -1,5 +1,7 @@
 # A Pipelined Analog Compute-in-Memory DNN Inference Accelerator with Hardware Variability Compensation
 
+SPICE netlists, simulation outputs, and accuracy scripts for the two-stage DNN-to-WTA workflow.
+
 Get `32nm_HP.pm` from the [PTM archive](https://mec.umn.edu/ptm) (Bulk CMOS Models → 32 nm → HP) and place a copy in each simulation folder.
 
 1. **DNN:** In [DNN_Level_Shifter](DNN_Level_Shifter), extract `dnn_netlists.zip` and run `dnn_level_shifter.sp`. The archived output waveforms are in `dnn_output_waveforms.csv`.
