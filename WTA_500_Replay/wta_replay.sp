@@ -1,4 +1,17 @@
-TCAS-I reproduction netlist | Shuchao Gao (Scophield)
+Proposed WTA comparator starts 10 ns, S1 boundary 15.0 ns, chip=00
+.subckt AMNN2 g out vn vp vh ref
+m2 vh net1 net1 vh pmos W=1e-6/4.5 L=220e-9/4.5
+m3 net3 net1 vh vh pmos W=1e-6/4.5 L=220e-9/4.5
+m4 net1 vn net2 g nmos W=10e-6/4.5 L=220e-9/4.5
+m5 net2 vp net3 g nmos W=10e-6/4.5 L=220e-9/4.5
+m7 g net5 net5 g nmos W=500e-9/4.5 L=220e-9/4.5
+m8 net2 net5 g g nmos W=2e-6/4.5 L=220e-9/4.5
+m10 out net3 vh vh pmos W=3e-6/4.5 L=220e-9/4.5
+m11 out net5 g g nmos W=3e-6/4.5 L=220e-9/4.5
+*m14 vh out1 out vh pmos W=3e-6/4.5 L=220e-9/4.5
+*m15 out out1 g g nmos W=3e-6/4.5 L=220e-9/4.5
+r1 vh net5 100e3
+.ends AMNN2
 .subckt AMPP2 f g out vn vp vh ref
 m1 vh net1 net1 vh pmos W=220n L=40n
 m2 net2 net1 vh vh pmos W=2u L=40n
@@ -418,7 +431,7 @@ XB2_10 g vh buf10 iout10 INV_DRV2
 .option post=0 ingold=2 numdgt=9 measdgt=9 width=240
 
 
-.include "actual_500_490.sp"
+.include "actual_500_proposed.sp"
 .option post=0 ingold=2 numdgt=9 measdgt=9 width=240 reltol=1e-4
 .tran .1n 10090n
 .measure tran i0_000 FIND v(vl1outn1) AT=78.000n
