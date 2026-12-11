@@ -1,13 +1,13 @@
-SPICE netlists, input stimuli, and expected output samples for two separate simulations: DNN inference and winner-take-all (WTA).
+SPICE netlists, input stimuli, and author simulation results for two separate simulations: DNN inference and winner-take-all (WTA).
 
-## [DNN_netlist_with_input_stimuli](DNN_Level_Shifter/)
+## [DNN_netlist_with_input_stimuli](DNN_netlist_with_input_stimuli/)
 
-1. [SPICE netlist and input stimuli](DNN_Level_Shifter/dnn_netlists.zip): DNN netlists with input level shifters and their input stimuli.
-2. [simulation results by authors](DNN_Level_Shifter/dnn_expected_output.csv): sample times, labels, and ten DNN output voltages.
+1. [SPICE netlist and input stimuli](DNN_netlist_with_input_stimuli/SPICE%20netlist%20and%20input%20stimuli.zip): DNN netlists with input level shifters and their input stimuli.
+2. [simulation results by authors](DNN_netlist_with_input_stimuli/simulation%20results%20by%20authors.csv): sample times, labels, and ten DNN output voltages.
 
-## [WTA_netlist_with_input_stimuli](WTA_500_Replay/)
+## [WTA_netlist_with_input_stimuli](WTA_netlist_with_input_stimuli/)
 
-3. **SPICE netlist and input stimuli:** [WTA netlist](WTA_500_Replay/wta_replay.sp) and [input stimuli](WTA_500_Replay/actual_500_proposed.sp).
-4. [simulation results by authors](WTA_500_Replay/wta_expected_output.csv): sample times, labels, and ten WTA output voltages.
+3. [SPICE netlist and input stimuli](WTA_netlist_with_input_stimuli/SPICE%20netlist%20and%20input%20stimuli.zip): the WTA netlist and its input voltage stimuli.
+4. [simulation results by authors](WTA_netlist_with_input_stimuli/simulation%20results%20by%20authors.csv): sample times, labels, and ten WTA output voltages.
 
-Save the [PTM 32-nm HP model](https://mec.umn.edu/ptm) as `32nm_HP.pm` beside each netlist before running it. Use the supplied WTA stimulus file with the WTA netlist.
+Extract the ZIP before running the corresponding simulation. Save the [PTM 32-nm HP model](https://mec.umn.edu/ptm) as `32nm_HP.pm` beside each netlist. The WTA netlist uses the stimulus file supplied in the same ZIP.
