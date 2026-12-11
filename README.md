@@ -1,5 +1,3 @@
-# A Pipelined Analog Compute-in-Memory DNN Inference Accelerator with Hardware Variability Compensation
-
 SPICE netlists, input stimuli, and expected output samples for two separate simulations: DNN inference and winner-take-all (WTA) replay.
 
 ## [DNN_netlist_with_input_stimuli](DNN_Level_Shifter/)
