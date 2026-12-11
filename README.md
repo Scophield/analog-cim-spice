@@ -1,4 +1,4 @@
-Here, I upload four files to help readers reproduce the SPICE simulations described in the paper. The simulations are organized into two steps: deep neural network (DNN) inference and winner-take-all (WTA) classification. Each step has two files: a ZIP archive containing the SPICE netlist and input stimuli, and a CSV file containing the authors’ simulation results for comparison. The 500 input samples are ordered by their true digit labels from 0 through 9, with this sequence repeated 50 times.
+Here, I upload four files to help readers reproduce the SPICE simulations described in the paper. The simulations are organized into two steps: deep neural network (DNN) inference and winner-take-all (WTA) classification. Each step has two files: a ZIP archive containing the SPICE netlist and input stimuli, and a CSV file containing the authors’ simulation results for inference. The 500 input samples are ordered by their true digit labels from 0 through 9, with this sequence repeated 50 times.
 
 ## Step 1: DNN inference
 
