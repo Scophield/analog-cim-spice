@@ -12,8 +12,8 @@ File 2 (csv file) contains the authors’ simulation results for reference.
 
 File 3 is the netlist of the WTA circuit. Its input stimuli are the output results of the Step 1 simulation (format must be transformed from csv file to input stimuli style). If readers wish to run Step 2 directly without performing Step 1, they can use the Step 1 simulation results by authors. File 4 is the authors' simulation results for reference.
 
-3. [SPICE netlist](WTA_netlist_with_input_stimuli/SPICE%20netlist%20and%20input%20stimuli.zip)
-4. [Simulation results by authors](WTA_netlist_with_input_stimuli/simulation%20results%20by%20authors.csv)
+3. [WTA netlist](WTA_netlist/WTA%20netlist.zip)
+4. [Simulation results by authors](WTA_netlist/simulation%20results%20by%20authors.csv)
 
 ## Transistor model
 
